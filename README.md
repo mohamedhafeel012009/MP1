@@ -1,6 +1,9 @@
 EDM-MODEL-EXAM-QUESTION-1
+
 DATE : 29.11.2026
+
 AIM
+
 To sketch the given drawing with dimensions using fusion 360 tool.
 
 REQUIREMENTS
